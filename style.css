@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+ 
+
+
+header{
+    background-color: #490014;
+    padding: 3rem;
+}
+
+
+body{
+    background-color: #E5E5E5 ;
+}
+
+.links {
+      position: absolute;
+    top: 20px;
+    left: 30px;
+    display: flex;
+    gap: 25px;
+    font-size: 25px; 
+}
+
+.links a {
+     color: var(--secondary-color);
+    text-decoration: none;
+}
+
+
+.icone {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 25px;
+    display: flex;
+    gap: 15px;
+    color: var(--segundary-color);
+}
+
+.Cards{
+      display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+     align-items: center;
+    margin-top: 2.5rem; 
+    gap: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+     
+}
+
+.card{
+    border: 2px solid #490014;
+    border-radius: 12px;
+    margin-top: 3rem;
+    background-color: #490014;
+    color: white;
+    animation: aparecer 0.8s ease;
+     
+     
+}
+
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.card img{
+    width: 100%;
+    border-radius: 12px;
+     
+    
+}
+
+.btn-whatsapp {
+    width: 100%;
+    padding: 12px 18px;
+
+    background-color: #490014;
+    color: #F2F0EB;
+
+    border: 1px solid #490014;
+    border-radius: 6px;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+      
+    border-color: #490014;
+}
+
+
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 2rem 1rem;
+        min-height: 70px;
+    }
+
+    .links {
+        position: static;
+        justify-content: center;
+        gap: 15px;
+        font-size: 17px;
+        margin-top: 35px;
+        flex-wrap: wrap;
+    }
+
+    .icone {
+        top: 15px;
+        right: 15px;
+        font-size: 20px;
+        gap: 10px;
+    }
+
+    .Cards {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin: 2rem 15px;
+    }
+
+    .card {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .btn-whatsapp {
+        font-size: 0.85rem;
+        padding: 11px 12px;
+    }
+}
